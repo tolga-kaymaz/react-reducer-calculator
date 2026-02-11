@@ -22,7 +22,8 @@
     "mutationobserver-shim": "^0.3.7",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.21.2"
+    "react-router-dom": "^6.21.2",
+     "vite": "^5.4.21"
   },
   "devDependencies": {
     "@testing-library/react": "^14.1.2",
@@ -35,7 +36,7 @@
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.5",
     "jsdom": "^23.0.1",
-    "vite": "^5.4.21",
+ 
     "vitest": "^1.1.0"
   }
 }
